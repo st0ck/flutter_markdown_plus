@@ -8,10 +8,12 @@ documentation: https://pub.dev/documentation/flutter_markdown_plus/latest/
 version: 1.0.12
 
 environment:
-  sdk: ^3.4.0
-  flutter: ">=3.27.1"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
+  material_ui: ^1.13.0
+  cupertino_ui: ^1.1.8
   flutter:
     sdk: flutter
   markdown: ^7.3.1
